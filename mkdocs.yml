@@ -1,0 +1,82 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+site_name: CAT reviews
+site_description: Trading ideas from books, tested in the open.
+site_author: Riccardo Ronco
+site_url: https://doubler2000.github.io/cat-reviews/
+repo_url: https://github.com/DoubleR2000/cat-reviews
+edit_uri: ""
+# Shown in every page's footer.
+copyright: >-
+  Research and education only, not investment advice or a recommendation to buy or sell any security.
+  Results are backtested on historical data, not real trading, and are no guide to future returns.
+docs_dir: docs
+site_dir: _site
+
+theme:
+  name: material
+  custom_dir: overrides
+  logo: img/logo.svg
+  favicon: img/logo.svg
+  features:
+    - navigation.sections
+    - content.code.copy
+  # Dark only (the approved front page); colours in docs/css/verdicts.css.
+  palette:
+    scheme: slate
+    primary: custom
+    accent: custom
+  font:
+    text: Inter
+    code: JetBrains Mono
+
+extra_css:
+  - css/verdicts.css
+
+# Visitor counts (GoatCounter: no cookies). The account name from goatcounter.com;
+# leave empty and no counting script is added.
+extra:
+  # The RSS icon in every page's footer (the feed is written by hooks/publish.py).
+  social:
+    - icon: fontawesome/solid/square-rss
+      link: https://doubler2000.github.io/cat-reviews/feed.xml
+      name: RSS feed of new reviews
+  goatcounter: "catreviews"
+  # Private comments: the address of the comment relay (tools/comment-relay, a Cloudflare
+  # Worker that files each comment in a private repo). Empty: no form is shown.
+  comment_endpoint: "https://cat-comments-relay.catreviews.workers.dev"
+  # Amazon Associates UK tracking tag (e.g. "name-21"). Empty: plain links, no disclosure.
+  # Set: every book link carries it and the required disclosure is printed beside it.
+  amazon_tag: "catreviews-21"
+  # Buttondown newsletter name (buttondown.com/<name>): each new review is emailed from the RSS
+  # feed by Buttondown's RSS-to-email. Empty: no sign-up box.
+  buttondown: "catreviews"
+
+hooks:
+  - hooks/publish.py
+
+markdown_extensions:
+  - tables
+  - attr_list
+  - admonition
+  - pymdownx.details      # fold-out blocks (??? note) for long tables
+  - toc: {permalink: true}
+
+exclude_docs: |
+  /coming.yml
+
+not_in_nav: |
+  /thanks.md
+  /trades/
+
+nav:
+  - Home: index.md
+  - The CAT: cat.md
+  - The scientific method: science.md
+  - How we test: method.md
+  - Learn:
+      - learn/index.md
+      - "Quant notes":
+          - "1 · Eight ways a backtest lies to you": learn/quant/tools.md
+  - About: about.md
+  - Subscribe (free): https://buttondown.com/catreviews
+  - Reviews: []   # filled by hooks/publish.py from the live reviews

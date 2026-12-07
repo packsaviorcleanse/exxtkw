@@ -1,0 +1,28 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# The next reviews' teasers. The home page shows the earliest one until its publish date (UTC), then drops it
+# by itself (hooks/publish.py, build_index.coming). Never give the verdict away here. Not copied to the site.
+- id: I-041
+  title: RSI(4) PowerZones
+  publish: 2026-12-08
+  teaser: >-
+    Larry Connors buys SPY when its 4-day RSI drops under 30 while it trades above its 200-day average, and
+    reports 90% winners. We reproduced his numbers, then ran the rule on the years after his book, on all 47 US
+    ETFs he lists and 8 European ones, with dividends, against simply holding the same ETF, and with the worst
+    fills a trader could get. Every trade will be there to see.
+    [Get it by email](https://buttondown.com/catreviews).
+- id: I-063
+  title: Santa Claus rally
+  publish: 2026-12-15
+  teaser: >-
+    Seven trading days around New Year, and an almanac that says the S&P 500 rises in most of them. Does the
+    book's count hold? Is it there in markets the book never looked at? If tax-loss selling is the reason,
+    does the rally follow the tax year to April in London? And what was gold doing in the same seven days?
+    Out a week before this year's window opens. [Get it by email](https://buttondown.com/catreviews).
+- id: I-065
+  title: Adaptive Asset Allocation
+  publish: 2026-12-22
+  teaser: >-
+    Ten ordinary funds, one monthly routine, and a book that shows 15% a year with a worst fall under 9%. Can the
+    number be rebuilt from outside? What happened in the twelve years after the book's data ended? Which of its
+    parts earn their keep, what does it cost to run, and would simply holding all ten have done as well?
+    [Get it by email](https://buttondown.com/catreviews).
